@@ -11957,6 +11957,950 @@
 			"stroke": {
 				"var": "3g0wqlx"
 			}
+		},
+		{
+			"id": "wnzmmuy",
+			"type": "frame",
+			"name": "landingpage",
+			"preset": "custom",
+			"x": 10292,
+			"y": -486,
+			"w": 1440,
+			"h": 2563,
+			"fill": "#FFFFFF",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "2gafut0",
+					"type": "group",
+					"name": "menu",
+					"x": 10357,
+					"y": -456,
+					"w": 1302,
+					"h": 81,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "5nl6lhs",
+							"type": "line",
+							"name": "linha separação",
+							"x": 10361,
+							"y": -375,
+							"w": 1292,
+							"h": -2,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"stroke": {
+								"var": "3g0wqlx"
+							},
+							"strokeWidth": 1,
+							"filters": {}
+						},
+						{
+							"id": "x4ab2er",
+							"type": "group",
+							"name": "logo",
+							"x": 10357,
+							"y": -456,
+							"w": 299,
+							"h": 74,
+							"opacity": 1,
+							"visible": true,
+							"locked": false,
+							"children": [
+								{
+									"id": "0yb8zlz",
+									"type": "image",
+									"name": "Patinha_Pata_Viva.png",
+									"src": "imagens/Patinha_Pata_Viva.png",
+									"fit": "cover",
+									"x": 10357,
+									"y": -456,
+									"w": 77,
+									"h": 74,
+									"radius": 0,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {}
+								},
+								{
+									"id": "wfe01t8",
+									"type": "text",
+									"name": "Nome site (cópia)",
+									"text": "Dog Dodoi",
+									"x": 10460,
+									"y": -445,
+									"w": 196,
+									"h": 44,
+									"fontSize": 45,
+									"fontWeight": 400,
+									"fontFamily": "Impact",
+									"color": {
+										"var": "pzt8rd6"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								}
+							],
+							"filters": {}
+						},
+						{
+							"id": "al1gife",
+							"type": "group",
+							"name": "redirecionar",
+							"x": 10907,
+							"y": -428,
+							"w": 307,
+							"h": 28,
+							"opacity": 1,
+							"visible": true,
+							"locked": false,
+							"children": [
+								{
+									"id": "rd2r822",
+									"type": "text",
+									"name": "btn recurso",
+									"text": "Recursos",
+									"x": 10907,
+									"y": -428,
+									"w": 121,
+									"h": 28,
+									"fontSize": 24,
+									"fontWeight": 400,
+									"fontFamily": "Inter",
+									"color": {
+										"var": "w7gm1e8"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								},
+								{
+									"id": "703x52c",
+									"type": "text",
+									"name": "btn cm testar",
+									"text": "Como testar",
+									"x": 11066,
+									"y": -428,
+									"w": 148,
+									"h": 28,
+									"fontSize": 24,
+									"fontWeight": 400,
+									"fontFamily": "Inter",
+									"color": {
+										"var": "w7gm1e8"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								}
+							],
+							"filters": {}
+						},
+						{
+							"id": "75rgx9k",
+							"type": "group",
+							"name": "btn abrir porotipo",
+							"x": 11433,
+							"y": -442,
+							"w": 226,
+							"h": 53,
+							"opacity": 1,
+							"visible": true,
+							"locked": false,
+							"children": [
+								{
+									"id": "tmuw9hl",
+									"type": "rect",
+									"name": "Retângulo 67",
+									"x": 11433,
+									"y": -442,
+									"w": 226,
+									"h": 53,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"fill": "#D9D9D9",
+									"stroke": "#111111",
+									"strokeWidth": 0,
+									"radius": 9,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {},
+									"fills": [
+										{
+											"id": "legacy-fill-tmuw9hl",
+											"type": "solid",
+											"color": {
+												"var": "810i6vi"
+											},
+											"opacity": 1,
+											"visible": true,
+											"blend": ""
+										}
+									]
+								},
+								{
+									"id": "z5dputq",
+									"type": "text",
+									"name": "Texto 152",
+									"text": "Abir protótipo",
+									"x": 11469,
+									"y": -431,
+									"w": 157,
+									"h": 28,
+									"fontSize": 24,
+									"fontWeight": 400,
+									"fontFamily": "Inter",
+									"color": {
+										"var": "zyt3ds2"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {},
+									"stroke": {
+										"var": "zyt3ds2"
+									}
+								}
+							],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "a59cei1",
+					"type": "group",
+					"name": "pt1 cima",
+					"x": 10362,
+					"y": -227,
+					"w": 602,
+					"h": 402,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "p91gnxm",
+							"type": "group",
+							"name": "escritas cima",
+							"x": 10362,
+							"y": -227,
+							"w": 602,
+							"h": 332,
+							"opacity": 1,
+							"visible": true,
+							"locked": false,
+							"children": [
+								{
+									"id": "88qv76b",
+									"type": "text",
+									"name": "TXT GESTÃO",
+									"text": "GESTÃO VETERINÁRIA",
+									"x": 10367,
+									"y": -227,
+									"w": 272,
+									"h": 31,
+									"fontSize": 24,
+									"fontWeight": 400,
+									"fontFamily": "Georgia",
+									"color": {
+										"var": "w7gm1e8"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								},
+								{
+									"id": "5t4msgl",
+									"type": "text",
+									"name": "titulo",
+									"text": "A rotina da clínica em um só lugar.",
+									"x": 10362,
+									"y": -189,
+									"w": 602,
+									"h": 179,
+									"fontSize": 80,
+									"fontWeight": 400,
+									"fontFamily": "Impact",
+									"color": {
+										"var": "pzt8rd6"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								},
+								{
+									"id": "qkcoz3s",
+									"type": "text",
+									"name": "resumo",
+									"text": "Cadastre tutores e pets, acompanhe as consultas do dia e organize a agenda da clínica em um único painel.",
+									"x": 10368,
+									"y": 14,
+									"w": 575,
+									"h": 91,
+									"fontSize": 24,
+									"fontWeight": 400,
+									"fontFamily": "Inter",
+									"color": {
+										"var": "w7gm1e8"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								}
+							],
+							"filters": {}
+						},
+						{
+							"id": "ghtl3sz",
+							"type": "group",
+							"name": "btns cima",
+							"x": 10362,
+							"y": 122,
+							"w": 405,
+							"h": 53,
+							"opacity": 1,
+							"visible": true,
+							"locked": false,
+							"children": [
+								{
+									"id": "jq5mi3a",
+									"type": "group",
+									"name": "btn abrir porotipo (cópia)",
+									"x": 10362,
+									"y": 122,
+									"w": 226,
+									"h": 53,
+									"opacity": 1,
+									"visible": true,
+									"locked": false,
+									"children": [
+										{
+											"id": "krxb5sc",
+											"type": "rect",
+											"name": "Retângulo 67",
+											"x": 10362,
+											"y": 122,
+											"w": 226,
+											"h": 53,
+											"opacity": 1,
+											"rotation": 0,
+											"visible": true,
+											"locked": false,
+											"fill": "#D9D9D9",
+											"stroke": "#111111",
+											"strokeWidth": 0,
+											"radius": 9,
+											"padding": [
+												0,
+												0,
+												0,
+												0
+											],
+											"shadows": [],
+											"outline": {
+												"width": 0,
+												"style": "solid",
+												"color": "#0D99FF",
+												"offset": 0
+											},
+											"filters": {},
+											"fills": [
+												{
+													"id": "legacy-fill-tmuw9hl",
+													"type": "solid",
+													"color": {
+														"var": "810i6vi"
+													},
+													"opacity": 1,
+													"visible": true,
+													"blend": ""
+												}
+											]
+										},
+										{
+											"id": "rgz0d58",
+											"type": "text",
+											"name": "Texto 152",
+											"text": "Abir protótipo",
+											"x": 10398,
+											"y": 133,
+											"w": 157,
+											"h": 28,
+											"fontSize": 24,
+											"fontWeight": 400,
+											"fontFamily": "Inter",
+											"color": {
+												"var": "zyt3ds2"
+											},
+											"align": "left",
+											"lineHeight": 1.25,
+											"letterSpacing": 0,
+											"fill": "transparent",
+											"opacity": 1,
+											"rotation": 0,
+											"visible": true,
+											"locked": false,
+											"padding": [
+												0,
+												0,
+												0,
+												0
+											],
+											"shadows": [],
+											"outline": {
+												"width": 0,
+												"style": "solid",
+												"color": "#0D99FF",
+												"offset": 0
+											},
+											"textShadows": [],
+											"filters": {},
+											"stroke": {
+												"var": "zyt3ds2"
+											}
+										}
+									],
+									"filters": {}
+								},
+								{
+									"id": "oox093i",
+									"type": "text",
+									"name": "btn recurso (cópia)",
+									"text": "Ver Recursos",
+									"x": 10612,
+									"y": 131,
+									"w": 155,
+									"h": 28,
+									"fontSize": 24,
+									"fontWeight": 400,
+									"fontFamily": "Inter",
+									"color": {
+										"var": "w7gm1e8"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {},
+									"fills": [
+										{
+											"id": "legacy-fill-oox093i",
+											"type": "solid",
+											"color": "transparent",
+											"opacity": 1,
+											"visible": true,
+											"blend": ""
+										}
+									]
+								}
+							],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "bpw9xmk",
+					"type": "rect",
+					"name": "PT RECURSOS",
+					"x": 10287,
+					"y": 335,
+					"w": 1445,
+					"h": 1813,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-bpw9xmk",
+							"type": "solid",
+							"color": "#EAF2E8",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "ho93g1z",
+					"type": "text",
+					"name": "TXT rECURSOS",
+					"text": "RECURSOS",
+					"x": 10376,
+					"y": 379,
+					"w": 121,
+					"h": 31,
+					"fontSize": 26,
+					"fontWeight": 300,
+					"fontFamily": "Impact",
+					"color": {
+						"var": "w7gm1e8"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "01megy6",
+					"type": "text",
+					"name": "TXT rECURSOS (cópia)",
+					"text": "Do cadastro à consulta",
+					"x": 10375,
+					"y": 423,
+					"w": 528,
+					"h": 31,
+					"fontSize": 55,
+					"fontWeight": 300,
+					"fontFamily": "Impact",
+					"color": {
+						"var": "pzt8rd6"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "f9bicto",
+					"type": "rect",
+					"name": "card1",
+					"x": 10371,
+					"y": 567,
+					"w": 1283,
+					"h": 368,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "3g0wqlx"
+					},
+					"strokeWidth": 4,
+					"radius": 15,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-f9bicto",
+							"type": "solid",
+							"color": {
+								"var": "zyt3ds2"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "r6d9jr2",
+					"type": "group",
+					"name": "simbolo",
+					"x": 10434,
+					"y": 628,
+					"w": 79,
+					"h": 72,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "ey0h2vb",
+							"type": "rect",
+							"name": "Retângulo 71",
+							"x": 10434,
+							"y": 628,
+							"w": 79,
+							"h": 72,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": "#111111",
+							"strokeWidth": 0,
+							"radius": 10,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": [
+								{
+									"id": "legacy-fill-ey0h2vb",
+									"type": "solid",
+									"color": {
+										"var": "besuz9n"
+									},
+									"opacity": 1,
+									"visible": true,
+									"blend": ""
+								}
+							]
+						},
+						{
+							"id": "k0r67f9",
+							"type": "image",
+							"name": "Icone_Tutores_Branco.png",
+							"src": "imagens/Icone_Tutores_Branco.png",
+							"fit": "cover",
+							"x": 10445,
+							"y": 644,
+							"w": 55,
+							"h": 42,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "wcl6vqf",
+					"type": "text",
+					"name": "Texto 160",
+					"text": "Tutores\n",
+					"x": 10437,
+					"y": 727,
+					"w": 100,
+					"h": 32,
+					"fontSize": 24,
+					"fontWeight": 700,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "pzt8rd6"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {},
+			"fills": [
+				{
+					"id": "legacy-fill-wnzmmuy",
+					"type": "solid",
+					"color": {
+						"var": "t8dmpjm"
+					},
+					"opacity": 1,
+					"visible": true,
+					"blend": ""
+				}
+			]
 		}
 	],
 	"variables": {
